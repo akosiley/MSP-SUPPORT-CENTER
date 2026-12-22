@@ -1,0 +1,6 @@
+{
+  "name": "MSP Support Command Center",
+  "description": "Dark-mode, single-screen IT helpdesk dashboard for shift tracking, AI-drafted HaloPSA internal notes, SOP playbook matching, Telanisys directory lookup, and quick tool launching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
